@@ -1,0 +1,40 @@
+
+
+.cuerpo{
+    display: flex;
+    justify-content: space-between;
+}
+header{
+    width: 100%;
+    background-color: rgba(78, 78, 231, 0.486);
+    margin-left: 40%;  
+}
+
+main{
+    width: 60%;
+    background-color: lightgray;
+}
+
+aside{
+    width: 19.35%;
+    background-color: lightblue;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+footer ul{
+    background-color: rgb(164, 84, 238);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    white-space: nowrap;
+}
+
+.video{
+    display: block;
+    margin: auto;
+
+}
+
+

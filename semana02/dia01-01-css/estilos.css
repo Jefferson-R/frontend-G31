@@ -1,0 +1,38 @@
+body{
+    color: blue;              /* Color del texto */
+    font-size: 20px;          /* Tamaño de la letra */
+    font-family: Arial;       /* Tipo de fuente */
+    font-weight: bold;        /* Negrita */
+    font-style: italic;       /* Cursiva */
+    text-align: center;       /* Alineación */
+    text-decoration: none;    /* Quitar subrayado */
+    line-height: 1.5;         /* Espacio entre líneas */
+    letter-spacing: 2px;      /* Espacio entre letras */
+    text-transform: uppercase;/* MAYÚSCULAS */
+}
+
+
+/* ESTILOS CON ID = # */
+#sh2{
+    background-color: green;
+}
+
+#sh3{
+    background-color: rgb(247, 247, 39);
+}
+
+#sh4{
+    background-color: rgb(221, 65, 65);
+    color: black;
+}
+
+/* ESTILOS CON CLASS = .*/
+
+.texto-class{
+    color: yellow;
+    background-color: black;
+}
+
+.btntexto-resaltado{
+    background-color: red;
+}
