@@ -1,0 +1,65 @@
+
+/* font-family: "Inter", sans-serif; */
+
+body{
+
+    background-color: hsl(0, 0%, 8%);
+
+    font-family: "Inter", sans-serif;
+    color: hsl(0, 0%, 100%);
+
+    display: flex; /* contenedor flexible*/
+    justify-content: center; /*Alineamiento horizontal*/
+    align-items: center; /*Alineamiento vertical*/
+    height: 80vh;
+    
+
+}
+
+main{
+    
+    background-color: hsl(0, 0%, 12%);
+    padding: 50px;
+
+    border-radius: 3%;
+    text-align: center;
+}
+
+.foto{
+    border: solid hsl(75, 94%, 57%);
+
+    background-image: url(assets/images/avatar-jessica.jpeg);
+    background-size: cover;
+    background-position: center;
+
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    margin: 0 auto;
+
+}
+
+h2{
+    color: hsl(75, 94%, 57%);
+}
+
+p{
+    padding: 20px;
+}
+
+.links{
+    display: flex;
+    flex-direction: column; /* crea como columnas*/
+    gap: 15px;
+}
+
+.links a {
+    text-decoration: none; /* Quita el subrayado que tiene por defecto*/
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    padding: 15px; 
+    border-radius: 10px;
+    font-weight: blod;
+    
+}
+
