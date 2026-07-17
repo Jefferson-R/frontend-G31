@@ -1,0 +1,117 @@
+
+/*
+font-family: "Montserrat", sans-serif;
+font-family: "Fraunces", serif;
+
+*/
+
+body{
+    
+    background-color: hsl(30, 38%, 92%);
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px; /*tamaño de texto*/
+
+    display: flex;
+    justify-content: center; /*Alineamiento horizontal*/
+    align-items: center; /*Alineamiento vertical*/
+    height: 100vh; /*altura del viupur*/
+
+}
+
+main{
+   
+
+    width: 650px;
+
+    min-height: 460px;
+
+    display: flex;
+
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.photo{
+    width: 350px;
+    background-image: url(images/image-product-desktop.jpg);
+    background-size: cover;
+}
+
+.content{
+    
+    width: 300px;
+
+    padding: 28px; /* Agrega espacio en el contenido*/
+
+    background-color: hsl(0, 0%, 100%);
+    
+}
+
+.content h2{
+    
+    margin: 0;
+
+    color: hsl(228, 12%, 48%);
+    font-size: 14px; /* Cambia el tamañao de la letra*/
+    font-weight: 500; /*Cambia el espesor de la letra*/
+    letter-spacing: 7px; /*Genera espacio en las legras*/
+    text-transform: uppercase; /*Convierte en letras mayusculas*/
+}
+
+.content h1{
+    color: hsl(212, 21%, 14%);
+    font-family: "Fraunces", serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1;
+    
+}
+
+
+.content p{
+   /* border: solid  red;*/
+    color: hsl(228, 12%, 48%); 
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+.content div{
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.content span{
+    /*border: solid  red;*/
+    color: hsl(158, 36%, 37%);
+    
+    font-family: "Fraunces", serif;
+    font-size: 40px;
+    font-weight: bold;
+
+}
+
+.content s{
+    color: hsl(228, 12%, 48%);
+}
+
+.content button{
+    border: none;
+    background-color: hsl(158, 36%, 37%);
+    color: white;
+
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+
+    padding: 14px;
+    width: 100%;
+    border-radius: 7px;
+    
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+
+    margin-top: 21px;
+    
+}
