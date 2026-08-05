@@ -1,0 +1,192 @@
+
+
+/*  font-family: "Raleway", sans-serif;  */
+/*  font-family: "Open Sans", sans-serif; */
+
+
+/* GENERALES */
+
+/* Selector universal */
+
+* {
+    /* border: 1px solid red; */
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html {
+    font-size: 14px; /* 16px es el valor por defecto*/
+}
+
+/* -------------------------------------------------------------- */
+
+body {
+    /* background-color: hsl(217, 28%, 15%); */
+    /* background-color: hsl(218, 28%, 13%); */
+    
+    
+
+    color: hsl(0, 0%, 100%);
+    font-family: "Open Sans", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    /* TODO: RWD (RESPONSIVE WEB DISIGN) PARA LAS SIGUIENTES IMAGENES*/
+    max-width: 100%; /* La imagen nunca será mas grande que su contenedor*/
+    height: auto;
+}
+
+/* UTILITARIOS */
+
+.hidden {
+    display: none;
+}
+
+.hero .wrapper {
+    width: min(100% - 3rem, 1440px); /* TODO: Adapta  el ancho de dispositivos mas pequeños como tables o moviles*/
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem; /* 2rem <> 28xp  <> 14px *2  */
+
+}
+
+/* HEADER */
+
+.header{
+   /* border: 1px solid red; */
+
+    display: flex;
+    justify-content: space-between; /* espacio entre las etiquetas*/
+    align-items: center;
+
+    padding-top: 42px;
+    background-color: hsl(217, 28%, 15%);
+}
+
+.header__logo{
+    /* border: 1px solid red; */
+
+    width: 140px;
+}
+
+.header__nav{
+    /* border: 1px solid red; */
+    display: flex;
+    gap: 42px;
+}
+
+  /*   HERO   */
+
+  /* REM: Root EM ( ancho de la letra M) */
+
+.hero{
+    /* border: 1px solid red; */
+    /* margin-top: 3rem; */ /* no porque el margin benera un color blanco*/
+    padding-top: 3rem;
+    margin-bottom: 12rem;
+    
+
+    background-image: url(images/bg-curvy-desktop.svg);
+    background-color: hsl(217, 28%, 15%);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: contain;
+}
+
+.hero__title{
+    /* min: Elije el valor mas pequeño entre los que le pasemos */
+    width: min(100% - 3rem, 720px);
+
+    font-family: "Raleway", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700; /* Por defecto */
+
+    text-align: center;
+}
+
+.hero__text{
+    width: min(100% - 3rem, 460px);
+    
+    text-align: center;
+}
+
+.hero__button{
+    border: none;
+
+    background-color: hsl(198, 60%, 50%);
+    border-radius: 1rem;
+    padding: 1rem;
+    min-width: 260px;
+    color: white;
+
+    font-weight: 700;
+}
+
+/*
+TAMAÑOS DE PANTALLA SUGERIDOS:
+
+576px  --> pantallas pequeñas (celulares)
+768px  --> pantallas pequeñas (tables y celulares)
+992px  --> pantallas medianas (Desktop)
+1280px  --> pantallas grandes (Desktops, TVs)
+*/
+
+/*  CONTAINER CONTENIDO PRODUCTIVE*/
+.productive{
+    /* border: 1px solid red; */
+    background-color: hsl(218, 28%, 13%);
+    display: flex;
+    align-items: center;
+    width: min(100% - 3rem, 992px);
+    margin: auto;
+  
+}
+
+
+.productive__content{
+    border: 2px solid red;
+    display: flex;
+
+    flex-direction: column;
+    
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.productive__image{
+
+    max-width: 50%; /* La imagen nunca será mas grande que su contenedor*/
+    height: auto;
+    /* padding: 2rem; */
+}
+
+.productive__text{
+    /* border: 1px solid red; */
+    font-size: 11px;
+}
+
+.productive__nav{
+
+    /* border: 1px solid red; */
+    font-size: 11px;
+    color: hsl(176, 68%, 64%);
+    width: 123px;
+
+    border-bottom: 1px solid hsl(176, 68%, 64%);
+    padding-bottom: 4px;
+
+}
+
+.productive__a{
+    /* border: 1px solid red; */
+    display: flex;
+    gap: 5px;
+}
