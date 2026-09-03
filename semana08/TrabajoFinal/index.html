@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon Ball CRUD</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="header">
+    <div>
+      <p class="subtitle">MARATÓN G31 - 2026</p>
+      <h1>Dragon Ball CRUD</h1>
+      <p>Gestiona tus personajes de Dragon Ball 🟠</p>
+    </div>
+    <div class="counter-box">
+      <span id="total-count">0</span>
+      <small>PERSONAJES</small>
+    </div>
+  </header>
+
+  <main class="app-container">
+    <!-- Panel Izquierdo: Formulario -->
+    <aside class="sidebar">
+      <div class="card-form">
+        <h2>👤 NUEVO PERSONAJE</h2>
+        <form id="character-form">
+          <input type="hidden" id="character-id">
+
+          <label>Nombre</label>
+          <input type="text" id="name" placeholder="Ej: Goku" required>
+
+          <label>Imagen (URL)</label>
+          <input type="url" id="image" placeholder="https://dragonball-api.com/..." required>
+
+          <label>Raza</label>
+          <input type="text" id="race" placeholder="Ej: Saiyan" required>
+
+          <label>Género</label>
+          <select id="gender">
+            <option value="">Elegir</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Unknown">Unknown</option>
+          </select>
+
+          <button type="submit" id="btn-save">+ Agregar Personaje</button>
+        </form>
+            <div class="json-card">
+                <div class="json-title">
+                💡 Estructura del JSON
+                </div>
+                <pre><code>{
+                "name": "Goku",
+                "image": "https://...jpg",
+                "race": "Saiyan",
+                "gender": "Male"
+                }</code></pre>
+            </div>
+
+      </div>
+    </aside>
+
+    <!-- Panel Derecho: Lista -->
+    <section class="main-content">
+      <h2>LISTA DE PERSONAJES</h2>
+      <div id="status-message"></div>
+      <div id="characters-container" class="character-list"></div>
+    </section>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
